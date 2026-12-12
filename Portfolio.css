@@ -179,3 +179,60 @@ footer p{
     text-align: center;
     color: white;
 }
+.contact-section {
+    background-color: #f8fafc;
+    padding: 65px 0 0 0; /* Neechay se padding 0 taake card footer ke sath cleanly mile */
+}
+
+/* Heading ko center karne ke liye */
+.contact-section h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.contact-subtitle {
+    text-align: center;
+    color: #475569;
+    max-width: 600px;
+    margin: 0 auto 35px auto;
+    line-height: 1.6;
+}
+
+/* Full width card */
+.contact-card {
+    width: 100%;
+    background-color: #ffffff;
+    border-top: 1px solid #e2e8f0;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 40px 0;
+}
+
+.contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    width: fit-content;
+    transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.contact-item i {
+    width: 22px;
+    text-align: center;
+    color: #2563eb;
+    font-size: 1.15rem;
+}
+
+.contact-item:hover {
+    color: #2563eb;
+    transform: translateX(4px);
+}
