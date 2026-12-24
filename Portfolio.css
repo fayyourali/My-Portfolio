@@ -237,26 +237,26 @@ footer p{
     transform: translateX(4px);
 }
 
-/* Mobile Responsive Header */
+/* Mobile Responsive Header (Left Logo, Right/Clean Links) */
 @media (max-width: 768px) {
     nav {
-        flex-direction: column;
+        flex-direction: row;
+        flex-wrap: wrap;
         height: auto;
-        padding: 15px 0;
-        gap: 10px;
+        padding: 12px 0;
+        gap: 8px 14px;
     }
 
     .logo {
-        font-size: 1.5rem;
+        font-size: 1.25rem;
     }
 
     .nav-links {
-        gap: 15px;
+        gap: 12px;
         flex-wrap: wrap;
-        justify-content: center;
     }
 
     .nav-links a {
-        font-size: 1rem;
+        font-size: 0.95rem;
     }
 }
